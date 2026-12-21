@@ -1,21 +1,26 @@
-# Mathesis paper template
+# Feasible lengths for the two-cycle, four-node ornament problem of Aceska, Lort, Ripperger and Wilcher
 
-One repository for one exact Mathesis paper version. This template has no selected paper or public books. The pinned upstream examples remain in `books/` for local reference and are hidden from every publication command.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+We answer Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, §1.2, p. 4) for two directed cycles and four attachment nodes by proving that the minimum common length is eight. On every difference distance magic base of order at least four, the feasible lengths are exactly the even integers from eight onwards. A sum bound excludes length six. Complementary pairs and a reversed copy give a construction at every feasible length.
 
-Start an executable Lean workspace with pinned Mathlib and trusted proof CI:
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 2
+- Mathesis record: [aceska-lort-ripperger-wilcher-four-node-two-cycles](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-four-node-two-cycles?version=2)
 
-```sh
-bash docs/layer-mathesis/mathesis harness-setup --repository OWNER/PAPER --branch main
-```
+## How to cite
 
-[Runnable harness, exact source admission and tests](docs/layer-mathesis/HARNESS.md) ·
-[Contribute a proof with your editor or AI · 提交证明](docs/layer-mathesis/CONTRIBUTE.md).
-One main theorem is optional; a paper may have multiple targets. Trureturing is
-an optional pinned profile. The included Lean demo is a non-credit engineering
-test, separate from the research registry.
+Haobo Ma, Wenlin Zhang (2026). Feasible lengths for the two-cycle, four-node ornament problem of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-four-node-two-cycles?version=2
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+## Statement progress
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/316a937e6ad70aef96c5d7c507cc8b5db8686aa0/D5/S3/Combinatorics/EdgeLabeling/DDMOGFourNodeOrnaments.lean) | No public receipt |
+
+## Prove a result from this paper
+
+For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
+
+Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 51062,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d9e44f6c66d9a06ed593eb0a08558cbb8dbc3cc63dae0000321c122130cd782f",
+      "sha256": "d9e44f6c66d9a06ed593eb0a08558cbb8dbc3cc63dae0000321c122130cd782f"
+    },
+    "source": {
+      "bytes": 3656,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "fc199bbc1c495552d86c64404add5c104566caf67fefaf06db7478d1ecff4134",
+      "sha256": "fc199bbc1c495552d86c64404add5c104566caf67fefaf06db7478d1ecff4134"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, §1.2, p. 4) for two directed cycles and four attachment nodes by proving that the minimum common length is eight. On every difference distance magic base of order at least four, the feasible lengths are exactly the even integers from eight onwards. A sum bound excludes length six. Complementary pairs and a reversed copy give a construction at every feasible length.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "316a937e6ad70aef96c5d7c507cc8b5db8686aa0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/316a937e6ad70aef96c5d7c507cc8b5db8686aa0/D5/S3/Combinatorics/EdgeLabeling/DDMOGFourNodeOrnaments.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 51062,
+      "sha256": "d9e44f6c66d9a06ed593eb0a08558cbb8dbc3cc63dae0000321c122130cd782f",
+      "url": "/api/v1/collected-papers/aceska-lort-ripperger-wilcher-four-node-two-cycles/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T20:00:31.582965117Z",
+    "record": "aceska-lort-ripperger-wilcher-four-node-two-cycles",
+    "repository_name": "10.5281-zenodo.25503261-feasible-lengths-for-the-two-cycle-four-node-ornament-problem-of-aceska",
+    "source": {
+      "bytes": 3656,
+      "sha256": "fc199bbc1c495552d86c64404add5c104566caf67fefaf06db7478d1ecff4134",
+      "url": "/api/v1/collected-papers/aceska-lort-ripperger-wilcher-four-node-two-cycles/files/source?version=2"
+    },
+    "title": "Feasible lengths for the two-cycle, four-node ornament problem of Aceska, Lort, Ripperger and Wilcher",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T20:00:31.582965117Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "aceska-lort-ripperger-wilcher-four-node-two-cycles"
+  }
+}
