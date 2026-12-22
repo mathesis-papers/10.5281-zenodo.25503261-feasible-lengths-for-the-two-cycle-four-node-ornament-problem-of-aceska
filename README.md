@@ -5,13 +5,15 @@
 We answer Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, §1.2, p. 4) for two directed cycles and four attachment nodes by proving that the minimum common length is eight. On every difference distance magic base of order at least four, the feasible lengths are exactly the even integers from eight onwards. A sum bound excludes length six. Complementary pairs and a reversed copy give a construction at every feasible length.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25503262](https://doi.org/10.5281/zenodo.25503262)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25503261](https://doi.org/10.5281/zenodo.25503261)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [aceska-lort-ripperger-wilcher-four-node-two-cycles](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-four-node-two-cycles?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Feasible lengths for the two-cycle, four-node ornament problem of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-four-node-two-cycles?version=2
+Haobo Ma, Wenlin Zhang (2026). Feasible lengths for the two-cycle, four-node ornament problem of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 2. https://doi.org/10.5281/zenodo.25503262
 
 ## Statement progress
 
